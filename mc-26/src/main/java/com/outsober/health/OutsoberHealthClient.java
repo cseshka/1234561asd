@@ -108,7 +108,7 @@ public class OutsoberHealthClient implements ClientModInitializer {
         Minecraft mc = Minecraft.getInstance();
         Config c = Config.get();
         if (!c.enabled || mc.player == null || mc.level == null) return;
-        if (mc.options.hideGui || SettingsScreen.open) return;
+        if (SettingsScreen.open) return;
 
         String self = fmt(mc.player.getHealth());
         String enemy = null;
